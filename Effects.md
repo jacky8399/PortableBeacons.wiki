@@ -1,6 +1,17 @@
 By modifying the effects section, you can control how potion effects behave in the plugin.
 By default, you can modify the effect duration, the maximum level, and whether particles are hidden.
 
+```yaml
+  default:
+    # How long the effects will last when applied, in ticks
+    duration: 280
+    # The maximum amplifier allowed in recipes
+    # To apply this change retroactively, see beacon-item.nerfs.force-downgrade
+    max-amplifier: 3
+    # Set to true to hide particles for the effect, false to use beacon ambient effect
+    hide-particles: false
+```
+
 You can also choose to override specific potion effects.
 Specified properties override values from the default section.
 For example, to prevent the night vision effect from flickering:
