@@ -33,7 +33,6 @@ night_vision:
 ### `exp-cost`
 You can also override the experience cost of this potion effect.
 Constants and placeholders are supported.
-`beacon-item.nerfs.exp-levels-per-minute` still needs to be non-zero for any exp to be consumed.
 When you supply a single value, the final cost will be `exp-cost * level`.
 ```yaml
 hero_of_the_village:
